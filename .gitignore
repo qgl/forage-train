@@ -19,10 +19,9 @@ env/
 .ipynb_checkpoints/
 
 # Local data and generated artifacts
-data/
-uploads/
-outputs/
-eda_outputs/
+data/raw/uploads/
+data/processed/
+artifacts/
 
 # Model and experiment outputs
 *.pt
