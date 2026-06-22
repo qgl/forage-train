@@ -1,0 +1,67 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local data and generated artifacts
+data/
+uploads/
+outputs/
+eda_outputs/
+
+# Model and experiment outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+mlruns/
+wandb/
+runs/
+tensorboard/
+
+# Images should not be committed
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.ico
+*.avif
+*.heic
+*.heif
+*.raw
+*.svg
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
